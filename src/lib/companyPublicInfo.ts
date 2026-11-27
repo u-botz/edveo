@@ -3,7 +3,7 @@ export const COMPANY_WHATSAPP_URL = "https://wa.me/919895656279";
 
 /** WhatsApp click-to-chat for CTA buttons — includes a pre-filled opening message. */
 export const COMPANY_WHATSAPP_CTA_URL =
-  "https://wa.me/919895656279?text=Hi%2C+I%27m+interested+in+Edveo+for+my+institute";
+  "https://wa.me/919895656279?text=Hi%2C+I%27d+like+to+discuss+growth+consultancy+for+my+institution.";
 
 /** `tel:` link target */
 export const COMPANY_PHONE_TEL = "tel:+919895656279";

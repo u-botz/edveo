@@ -1,0 +1,16 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import photo from "../photography.module.css";
+import { Check } from "lucide-react";
+import ConsultancyShell, { PageHero, PageCta } from "../components/ConsultancyShell";
+import s from "../consultancy.module.css";
+export const metadata: Metadata = { title: "EDVEO Technology — Digital Systems for Institutional Growth", description: "LMS, ERP, CRM, AI education tools, websites and automation that support your institution’s growth strategy.", alternates: { canonical: "/technology" } };
+const areas = [
+ {title:"Learning management", short:"Support the way your institution teaches.", description:"Connect learning delivery and academic workflows through an LMS selected around your programmes and student experience.", items:["LMS and digital learning platforms", "Teaching and learning workflows", "Education tools and academic support"]},
+ {title:"Institutional management", short:"Give everyday operations a connected foundation.", description:"Bring administrative processes and admissions activity into a more organised digital environment with ERP and CRM solutions.", items:["ERP for institutional administration", "CRM for enquiries and admissions", "Management visibility and reporting"]},
+ {title:"AI & automation", short:"Make more room for meaningful work.", description:"Identify where AI tools and automated workflows can support your educators and administrative teams. The starting point is a real institutional need.", items:["AI tutoring and education tools", "Process and workflow automation", "Digital systems connected to team needs"]},
+ {title:"Websites & digital presence", short:"A clearer first impression for your institution.", description:"Connect your website to your brand and admissions journey, helping prospective learners and families understand your institution and take the next step.", items:["Institutional website development", "Brand and content alignment", "Enquiry journeys and digital touchpoints"]},
+];
+export default function TechnologyPage() {
+ return <ConsultancyShell><PageHero eyebrow="EDVEO Technology" title={<>Good strategy deserves<br /><div className={`${s.wrap} ${photo.serviceOverview}`}><figure className={photo.banner}><Image src="/images/digital.jpg" alt="People reviewing information on a laptop" fill sizes="(max-width: 800px) 100vw, 1280px" /></figure><p className={photo.bannerCaption}>Illustrative photography</p></div>the right <span className={s.emphasis}>systems.</span></>} description="Technology is part of our institutional growth approach. We connect digital tools to your goals, operations and learning experience, with scope shaped around your needs." /><section className={s.section}><div className={s.wrap}>{areas.map((a,i) => <article className={s.serviceDetail} key={a.title}><span className={s.detailNumber}>0{i+1}</span><div><h2>{a.title}</h2><h3>{a.short}</h3><p>{a.description}</p></div><ul className={s.checkList}>{a.items.map(item => <li key={item}><Check aria-hidden="true" />{item}</li>)}</ul></article>)}</div></section><PageCta title="Find the right digital foundation." description="Tell us what your institution needs to do better. We’ll start there." /></ConsultancyShell>;
+}

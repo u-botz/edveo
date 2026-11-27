@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import ContactPageClient from "./ContactPageClient";
-
-export const metadata: Metadata = {
-  title: "Contact Us — Edveo | We Reply Within 2 Hours",
-  description:
-    "Get in touch with the Edveo team. Product demos, pricing questions, or technical support — we reply within 2 business hours on WhatsApp and email.",
-};
-
-export default function ContactPage() {
-  return <ContactPageClient />;
+import { institutions } from "@/lib/consultancy";
+import { growthChallenges } from "@/lib/growth";
+export const metadata: Metadata = { title: "Discuss Your Growth Plan — EDVEO", description: "Discuss your educational institution’s goals with EDVEO. Start a conversation about growth consultancy, branding, technology or academic development.", alternates: { canonical: "/contact" } };
+export default async function ContactPage({ searchParams }: { searchParams: Promise<{institution?: string;priority?:string}> }) {
+ const { institution,priority } = await searchParams;
+ const initialInstitution = institutions.some(item => item.title === institution) ? institution : "";
+ const initialPriority = growthChallenges.find(item=>item.id===priority)?.label ?? "";
+ return <ContactPageClient initialInstitution={initialInstitution} initialPriority={initialPriority} />;
 }

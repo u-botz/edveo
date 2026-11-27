@@ -1,67 +1,31 @@
 "use client";
-
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import EdveoLogo from "./EdveoLogo";
-import { COMPANY_WHATSAPP_CTA_URL } from "@/lib/companyPublicInfo";
-import { signupHref } from "@/lib/signupLinks";
-import styles from "./siteNavbar.module.css";
+import s from "./siteNavbar.module.css";
 
-export type NavPage = "home" | "solutions" | "pricing" | "resources" | "about" | "contact" | "product";
-
-type Props = {
-  /** Retained so existing pages keep compiling; the bar no longer renders section links. */
-  activePage?: NavPage;
-};
-
-export default function SiteNavbar({ activePage: _activePage }: Props) {
-  const [scrolled, setScrolled] = useState(false);
-
+export type NavPage = "home" | "solutions" | "pricing" | "resources" | "about" | "contact" | "product" | "services" | "approach" | "technology";
+const links = [{ href: "/work", label: "Our work" }, { href: "/services", label: "Expertise" }, { href: "/approach", label: "Approach" }, { href: "/about", label: "About" }];
+export default function SiteNavbar(_props: { activePage?: NavPage }) {
+  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const toggle = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    // The bar is white glass with dark text, so it may only turn opaque once it
-    // is over light ground. Flipping on a fixed offset put a grey slab on top of
-    // the dark hero, so the threshold tracks the hero's actual height instead.
-    const hero = document.querySelector<HTMLElement>("[data-hero]");
-
-    const handleScroll = () => {
-      const threshold = hero
-        ? hero.offsetHeight - 120
-        : 80; // pages without a dark hero flip almost immediately
-      setScrolled(window.scrollY > threshold);
-    };
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    window.addEventListener("resize", handleScroll);
-    handleScroll(); // Check initial scroll position
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", handleScroll);
-    };
-  }, []);
-
-  return (
-    <div className={`${styles.stickyWrapper} ${scrolled ? styles.stickyWrapperScrolled : ''}`}>
-      <nav className={styles.navbar}>
-        <Link href="/" className={styles.navBrand} aria-label="Edveo home">
-          <EdveoLogo variant="nav" />
-        </Link>
-
-        <div className={styles.navActions}>
-          {/* Hidden on phones, where the floating WhatsApp button already offers it. */}
-          <a
-            href={COMPANY_WHATSAPP_CTA_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.btnDemo}
-          >
-            Book a demo
-          </a>
-          <Link href={signupHref()} className={styles.btnTrial}>
-            Start free
-          </Link>
-        </div>
+    const escape = (event: KeyboardEvent) => { if (event.key === "Escape") { setOpen(false); toggle.current?.focus(); } };
+    if (open) document.addEventListener("keydown", escape);
+    return () => document.removeEventListener("keydown", escape);
+  }, [open]);
+  return <header className={s.header}>
+    <a className={s.skip} href="#main-content">Skip to content</a>
+    <div className={s.bar}>
+      <Link href="/" className={s.brand} aria-label="EDVEO home" onClick={() => setOpen(false)}><EdveoLogo variant="nav" /></Link>
+      <button className={s.toggle} type="button" ref={toggle} aria-expanded={open} aria-controls="site-navigation" aria-label={open ? "Close navigation" : "Open navigation"} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
+      <nav id="site-navigation" aria-label="Main navigation" className={`${s.nav} ${open ? s.open : ""}`}>
+        {links.map(l => <Link key={l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined} onClick={() => setOpen(false)}>{l.label}</Link>)}
+        <Link href="/contact" className={s.cta} onClick={() => setOpen(false)}>Discuss your growth <ArrowUpRight aria-hidden="true" /></Link>
       </nav>
     </div>
-  );
+  </header>;
 }

@@ -1,0 +1,48 @@
+.hero{background:#f8f8f2;color:#18241d;padding:40px 0 0}
+.wrap{width:min(1280px,calc(100% - 112px));margin:auto}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:25px;color:#52614a}
+.eyebrow::before{content:'';width:6px;height:6px;background:#6a8456;border-radius:50%}
+.title{font-size:clamp(52px,6.1vw,86px);line-height:1.03;letter-spacing:-.05em;font-weight:500;color:#18241d;max-width:1100px}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:55px;padding:28px 0 38px}
+.intro>p{font-size:17px;line-height:1.75;max-width:570px;color:#596354}
+.actions{display:flex;gap:23px;align-items:center;flex-shrink:0;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:space-between;gap:23px;background:#182b20;color:#fff;padding:15px 20px;border-radius:2px;font-size:13px;min-height:48px;transition:background .2s}
+.button:hover{background:#34523b}.button svg{width:18px;height:18px}
+.link{display:inline-flex;align-items:center;gap:13px;padding:10px 0;border-bottom:1px solid #a1ac98;font-size:13px}.link svg{width:17px;height:17px}
+.heroFigure{position:relative;height:480px;margin:0;background:#d8d6cc;overflow:hidden}
+.heroFigure img{object-fit:cover;object-position:center 48%;filter:saturate(.85) contrast(1.02)}
+.heroFigure::after{content:'';position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0c1c1399);pointer-events:none}
+.heroCaption{position:absolute;bottom:30px;left:32px;right:32px;z-index:1;display:flex;align-items:end;justify-content:space-between;gap:25px;color:#fff}
+.heroCaption>span{font-size:13px;line-height:1.5;letter-spacing:.015em;max-width:260px}
+.heroCaption>a{font-size:12px;display:flex;align-items:center;gap:20px}.heroCaption svg{width:19px;height:19px}
+.heroFoot{padding:17px 0 22px;display:flex;justify-content:space-between;gap:25px;font-size:11px;color:#63705c}
+.projectPhoto{position:relative;width:100%;height:340px;overflow:hidden;background:#d9ddd3}
+.projectPhoto img{object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.3,1);filter:saturate(.8) contrast(1.02)}
+.projectPhoto:hover img{transform:scale(1.035)}
+.photoLabel{position:absolute;left:15px;bottom:15px;background:#17271ed9;color:#fff;font-size:9px;letter-spacing:.04em;padding:5px 8px;line-height:1.4;z-index:1}
+.expertiseLayout{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:start}
+.expertisePhoto{position:sticky;top:120px;height:540px;overflow:hidden;background:#d9ddd3;margin:0}
+.expertisePhoto img{object-fit:cover;object-position:54% center;filter:saturate(.8)}
+.expertisePhoto figcaption{position:absolute;left:0;bottom:0;right:0;background:#17271edd;padding:20px 23px;color:#fff;font-size:14px;line-height:1.65}
+.expertiseList>a{grid-template-columns:25px 1fr 23px;gap:14px;padding:22px 0}
+.expertiseList h3{font-size:23px}.expertiseList p{grid-column:2;grid-row:2;font-size:14px;line-height:1.6}.expertiseList svg{grid-column:3;grid-row:1}
+.techFigure{position:relative;height:420px;overflow:hidden;margin:0 0 22px;background:#b5c2a9}
+.techFigure img{object-fit:cover;object-position:55% center;filter:saturate(.8)}
+.techLabels{display:flex;justify-content:space-between;gap:14px;border-top:1px solid #aab99a;padding-top:17px;font-size:11px;color:#52614a}
+.storyPhoto{height:520px}.storyPhoto .photoLabel{left:25px;bottom:25px}
+.peopleSection{padding:85px 0;border-bottom:1px solid #d9ddd3}
+.peopleGrid{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center}
+.peopleFigure{position:relative;height:440px;background:#d9ddd3;overflow:hidden;margin:0}
+.peopleFigure img{object-fit:cover;filter:saturate(.8)}
+.peopleCopy h2{font-size:clamp(36px,4vw,54px);line-height:1.08;font-weight:500;letter-spacing:-.04em;color:#18241d}
+.peopleCopy p{font-size:16px;line-height:1.85;color:#60685f;margin:25px 0;max-width:410px}
+.banner{position:relative;width:100%;height:420px;margin:0;overflow:hidden;background:#d9ddd3}
+.banner img{object-fit:cover;object-position:center;filter:saturate(.8)}
+.bannerCaption{font-size:11px;color:#60685f;padding-top:12px;line-height:1.7}
+.serviceOverview{padding:45px 0 0}
+.serviceImage{position:relative;height:185px;margin-top:22px;overflow:hidden;background:#d9ddd3}
+.serviceImage img{object-fit:cover;filter:saturate(.8)}
+@media(max-width:1100px){.wrap{width:calc(100% - 64px)}.intro{gap:30px;align-items:start}.intro>p{font-size:16px;max-width:480px}.actions{flex-direction:column;align-items:start;gap:10px}.heroFigure{height:440px}.expertiseLayout{gap:40px}.expertiseList h3{font-size:21px}.projectPhoto{height:300px}.peopleGrid{gap:45px}}
+@media(max-width:800px){.wrap{width:calc(100% - 40px)}.hero{padding-top:30px}.title{font-size:clamp(48px,8vw,65px)}.intro{flex-direction:column;align-items:start;gap:24px;padding:25px 0 30px}.intro>p{max-width:600px}.actions{flex-direction:row;align-items:center;gap:23px}.heroFigure{height:390px}.heroCaption{left:23px;right:23px;bottom:24px}.heroFoot{font-size:10px}.expertiseLayout{grid-template-columns:1fr;gap:30px}.expertisePhoto{position:relative;top:0;height:340px}.projectPhoto{height:360px}.techFigure{height:350px}.peopleSection{padding:60px 0}.peopleGrid{grid-template-columns:1fr;gap:30px}.peopleFigure{height:380px}.peopleCopy h2{font-size:42px}.peopleCopy p{max-width:560px}.storyPhoto{height:390px}.banner{height:340px}}
+@media(max-width:480px){.title{font-size:48px}.eyebrow{font-size:10px;margin-bottom:21px}.intro>p{font-size:15px}.actions{gap:18px}.button{font-size:12px;padding:14px 17px;gap:17px}.link{font-size:12px}.heroFigure{height:300px}.heroFigure img{object-position:49% center}.heroCaption{left:18px;right:18px;bottom:19px}.heroCaption>span{font-size:11px;max-width:170px}.heroCaption>a{font-size:10px;gap:10px}.heroFoot{gap:18px;line-height:1.5}.heroFoot>span{max-width:180px}.heroFoot>span:last-child{text-align:right}.projectPhoto{height:290px}.expertisePhoto{height:290px}.expertisePhoto figcaption{font-size:13px;padding:17px 20px}.techFigure{height:300px}.techLabels{font-size:10px;gap:12px;flex-wrap:wrap}.peopleFigure{height:300px}.peopleCopy h2{font-size:36px}.storyPhoto{height:320px}.banner{height:290px}.serviceImage{height:200px}}
+@media(prefers-reduced-motion:reduce){.projectPhoto img{transition:none}.projectPhoto:hover img{transform:none}}

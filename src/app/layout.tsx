@@ -1,42 +1,18 @@
 import type { Metadata } from "next";
+import { publicSiteUrl } from "@/lib/publicSiteUrl";
 import "./globals.css";
-
 export const metadata: Metadata = {
-  title: "Edveo — AI-Powered Institute Management Platform",
-  description:
-    "Run your coaching institute with AI agents that handle fees, attendance, admissions, and student analytics — automatically. Free to start, live in 5 minutes.",
-  keywords:
-    "institute management, coaching software, LMS, ERP, CRM, fee management, attendance tracking, education platform, India",
+  metadataBase: new URL(publicSiteUrl()),
+  title: "EDVEO — Educational Growth & Consultancy",
+  description: "We grow educational institutions through consultancy, branding and marketing, technology, operations and academic development. Build. Connect. Grow.",
+  keywords: "education consultancy, institutional growth, school consultancy, admissions marketing, education branding, academic development, Kerala, India",
   openGraph: {
-    title: "Edveo — AI-Powered Institute Management Platform",
-    description:
-      "One platform to run your entire coaching institute. LMS + ERP + CRM with built-in AI.",
-    siteName: "Edveo",
-    locale: "en_IN",
-    type: "website",
+    title: "EDVEO — We grow educational institutions",
+    description: "One partner for institutional strategy, branding, technology, operations and academic development.",
+    images: [{ url: "/edveo-brand.png", width: 1080, height: 1080, alt: "EDVEO" }],
+    siteName: "EDVEO", locale: "en_IN", type: "website",
   },
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body>{children}</body>
-    </html>
-  );
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="en"><body id="top">{children}</body></html>;
 }

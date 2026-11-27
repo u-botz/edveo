@@ -1,38 +1,7 @@
-/* Wordmark from /public/edveo-logo.png */
-
-.imgDefault, .imgNav {
-  height: 48px;
-  width: auto;
-  display: block;
-}
-
-.imgNavCompact {
-  height: 44px;
-  width: auto;
-  display: block;
-}
-
-.imgFooter {
-  height: 40px;
-  width: auto;
-  display: block;
-}
-
-/* White text variant using CSS filter */
-.whiteFilter {
-  filter: brightness(0) invert(1);
-}
-
-@media (max-width: 480px) {
-  .imgDefault, .imgNav {
-    height: 40px;
-  }
-
-  .imgNavCompact {
-    height: 36px;
-  }
-
-  .imgFooter {
-    height: 34px;
-  }
-}
+.logo { display:inline-flex; gap:10px; align-items:center; color:#080912; }
+.mark { width:46px; height:46px; display:block; position:relative; overflow:hidden; mix-blend-mode:multiply; flex-shrink:0; }
+.mark img { position:absolute; width:96px; height:96px; max-width:none; left:-25px; top:-15px; }
+.wordmark { font-family:Georgia,'Times New Roman',serif; font-weight:700; font-size:27px; letter-spacing:.015em; line-height:1; }
+.light { color:#f8f8f2; }
+.light .mark { mix-blend-mode:screen; }
+.light img { filter:invert(1); }
