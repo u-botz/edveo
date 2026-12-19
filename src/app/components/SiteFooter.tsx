@@ -13,6 +13,6 @@ export default function SiteFooter() {
       <div><h3>Start a conversation</h3><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a><a href={COMPANY_PHONE_TEL}>{COMPANY_PHONE_DISPLAY}</a><a href={COMPANY_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight aria-hidden="true" /></a></div>
       <div><h3>Find us</h3><p>{COMPANY_ADDRESS_DISPLAY}</p><p>Kerala, India</p></div>
     </div>
-    <div className={s.bottom}><span>© {new Date().getFullYear()} EDVEO. All rights reserved.</span><div><Link href="/privacy-policy">Privacy policy</Link><Link href="/terms-of-service">Terms of service</Link></div><a href="#top">Back to top ↑</a></div>
+    <div className={s.bottom}><span>© {new Date().getFullYear()} EDVEO. All rights reserved.</span><div><Link href="/privacy-policy">Privacy policy</Link><Link href="/terms-of-service">Terms of service</Link><Link href="/delete-account">Delete account</Link></div><a href="#top">Back to top ↑</a></div>
   </div></footer>;
 }

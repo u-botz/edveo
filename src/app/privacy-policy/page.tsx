@@ -8,10 +8,10 @@ import { CONTACT_EMAIL } from "@/lib/contactEmail";
 export const metadata: Metadata = {
   title: "Privacy Policy — Edveo",
   description:
-    "How Edveo Technologies Private Limited collects, uses, and shares personal data for the Edveo platform, and how you can contact us or request deletion.",
+    "How Edveo Technologies Private Limited collects, uses, and shares personal data in the Edveo app and website, and how you can delete your data or contact us.",
 };
 
-const LAST_UPDATED = "26 April 2026";
+const LAST_UPDATED = "19 December 2026";
 const COMPANY_NAME = "Edveo Technologies Private Limited";
 
 export default function PrivacyPolicyPage() {
@@ -28,96 +28,180 @@ export default function PrivacyPolicyPage() {
 
           <div className={styles.body}>
             <p>
-              {COMPANY_NAME} (&quot;Edveo&quot;, &quot;we&quot;, &quot;us&quot;) operates the Edveo
-              platform and related websites (the &quot;Services&quot;). This Privacy Policy describes
-              how we handle personal information in connection with the Services.
+              {COMPANY_NAME} (&quot;Edveo&quot;, &quot;we&quot;, &quot;us&quot;) runs the Edveo
+              platform: the Edveo mobile app for Android and iOS, the Edveo websites, and the
+              websites and apps we run for academies (together, the &quot;Services&quot;). This
+              policy explains what personal data we collect, why, who we share it with, and the
+              choices you have.
             </p>
             <p>
-              By using the Services, you acknowledge this policy. If you do not agree, please do not
-              use the Services.
+              On Edveo, an <strong>academy</strong> is the school, coaching centre, institute or
+              educator you learn or work with. Your academy decides which features it uses and
+              controls the records of its own students and staff. We process that data for the
+              academy, to provide the Services.
             </p>
 
             <h2>1. What data we collect</h2>
-            <p>Depending on how you use Edveo, we may collect:</p>
             <ul>
               <li>
-                <strong>Name</strong> — for example when you register, are invited to an
-                organisation on Edveo, or contact us.
+                <strong>Account details</strong> — name, phone number, email address, your academy,
+                your role (student, teacher or owner) and an optional profile photo.
               </li>
               <li>
-                <strong>Email address</strong> — for account identification, sign-in, and
-                communications described below.
+                <strong>Learning activity</strong> — courses you join, lessons watched and how far,
+                test answers, scores and time taken per question, practice, attendance in live
+                classes, and study plans.
               </li>
               <li>
-                <strong>Payment information</strong> — when you subscribe or pay fees, payment
-                details are collected by our payment processor. We do not store full card numbers on
-                our own servers; we may receive limited billing metadata (for example transaction
-                references, subscription status, and billing contact details) needed to operate
-                billing.
+                <strong>Content you add</strong> — photos and PDFs you upload (for example answer
+                sheets, doubts and lessons), chat messages in live classes, and posts and replies in
+                community discussions.
+              </li>
+              <li>
+                <strong>Camera and microphone</strong> — used only during a live class, and only
+                when you turn them on. Both start off.
+              </li>
+              <li>
+                <strong>Photos and files on your phone</strong> — the app opens only the photos or
+                files you choose to upload.
+              </li>
+              <li>
+                <strong>Payment details</strong> — when you buy a course or pay fees, the payment is
+                handled by Razorpay (Android and web) or Apple (iPhone). We do not see or store your
+                full card or bank details; we receive the order, amount, status and a payment
+                reference.
+              </li>
+              <li>
+                <strong>Device data</strong> — a notification token so we can send you notifications,
+                and basic technical data in our server logs (such as IP address and app version) to
+                keep the Services working and secure.
               </li>
             </ul>
+            <p>
+              We do not collect your location, contacts or call logs. The app shows no ads and does
+              not track you across other apps or websites.
+            </p>
 
             <h2>2. How we use your data</h2>
-            <p>We use personal information only as needed to:</p>
             <ul>
+              <li>To create your account and sign you in, including by SMS code.</li>
+              <li>To provide lessons, live classes, tests, practice and community features.</li>
               <li>
-                <strong>Operate the platform</strong> — provide accounts, authentication, hosting,
-                security, support, and the features you or your organisation have subscribed to.
+                To give your academy reports on your progress, attendance and results, and to
+                suggest topics to practise.
               </li>
+              <li>To process purchases and show your fees and receipts.</li>
               <li>
-                <strong>Send transactional emails only</strong> — for example account verification,
-                password reset, receipts and billing notices, service announcements that affect your
-                account, and other messages that are directly related to a transaction or your use of
-                the Services. We do not use your data to send unrelated marketing email unless you
-                have separately opted in where the law requires consent.
+                To send notifications, SMS and emails about your account, classes, tests and
+                payments. We do not send unrelated marketing without your consent where the law
+                requires it.
               </li>
+              <li>To keep the Services secure, prevent misuse, and fix problems.</li>
+              <li>To meet legal, tax and accounting duties.</li>
             </ul>
 
-            <h2>3. Who we share data with</h2>
-            <p>We do not sell your personal information. We share it only with:</p>
+            <h2>3. AI features</h2>
+            <p>
+              Some features use artificial intelligence, if your academy turns them on: help marking
+              written answers, making questions, writing study plans and summaries, and an AI tutor.
+              For these, the relevant text or images (for example a student&apos;s answer and the
+              question) are sent to AI service providers to produce a result. A teacher reviews AI
+              marking before it counts.
+            </p>
+
+            <h2>4. Who we share data with</h2>
+            <p>We do not sell your personal data. We share it only with:</p>
             <ul>
               <li>
-                <strong>Payment processors</strong> — to authorise, process, and reconcile payments
-                and subscriptions. Their use of your information is governed by their own terms and
-                privacy policies.
+                <strong>Your academy</strong> — its teachers and staff see the data needed to teach
+                you and run the academy.
               </li>
               <li>
-                <strong>Email provider</strong> — to deliver the transactional emails described
-                above. The provider processes message content and delivery metadata on our behalf.
+                <strong>Service providers who work for us</strong>, under contract and only to run
+                the Services:
+                <ul>
+                  <li>cloud hosting and file storage (including Amazon Web Services and Cloudflare)</li>
+                  <li>video storage and streaming (Cloudflare and Bunny)</li>
+                  <li>live classes (LiveKit)</li>
+                  <li>push notifications (Google Firebase)</li>
+                  <li>SMS sign-in codes (our SMS provider) and bot protection (hCaptcha)</li>
+                  <li>email delivery (Amazon SES and Resend)</li>
+                  <li>payments (Razorpay and Apple)</li>
+                  <li>AI features (Anthropic, Google, OpenAI and Sarvam AI)</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Authorities</strong> — when the law requires it, or to protect the rights,
+                safety and security of our users, Edveo or others.
               </li>
             </ul>
             <p>
-              We may also disclose information if required by law, or to protect the rights, safety,
-              and security of Edveo, our users, and others.
+              Some of these providers may store or process data outside India.
             </p>
 
-            <h2>4. How you can request deletion</h2>
+            <h2>5. How long we keep data</h2>
             <p>
-              You may request deletion of personal information associated with your account by
-              emailing us at the address below. We will verify your request where reasonable and
-              delete or anonymise data that we are not legally required to retain (for example
-              certain accounting or tax records).
-            </p>
-            <p>
-              If your access is through an organisation (for example a school or institute), that
-              organisation may also hold or control related data; you may need to contact them for
-              changes on their tenant.
+              We keep your data while your account is active and your academy uses Edveo. When your
+              account or academy is deleted, we delete or anonymise your personal data, except
+              records we must keep by law (for example payment and tax records), which we keep for
+              the period the law requires.
             </p>
 
-            <h2>5. Contact for privacy queries</h2>
+            <h2>6. Security</h2>
             <p>
-              For questions about this policy, data practices, or to exercise your rights (including
-              deletion), contact:
+              Data is encrypted in transit (HTTPS). Access is limited to people who need it, and
+              each academy&apos;s data is kept separate from other academies. Lesson videos are
+              protected with watermarks and screen-recording blocks. No system is perfectly secure,
+              but we work to protect your data and will tell you and the authorities about a breach
+              as the law requires.
+            </p>
+
+            <h2>7. Children and students</h2>
+            <p>
+              The Edveo app is meant for people aged 13 and over. A student under 18 may use the
+              Services only with the consent of a parent or guardian, usually given through the
+              school or academy that enrols them. We do not knowingly collect data from children
+              under 13 without such consent. If you believe a child is using Edveo without consent,
+              contact us and we will delete the data.
+            </p>
+
+            <h2>8. Your rights and choices</h2>
+            <ul>
+              <li>See and correct your profile in the app or on the website.</li>
+              <li>Turn notifications, camera and microphone on or off at any time.</li>
+              <li>Ask us for a copy of your data, or to correct it.</li>
+              <li>
+                Delete your account in the app (Account → Delete account) or by email. See{" "}
+                <Link href="/delete-account">Delete your account</Link> for the steps and what is
+                kept.
+              </li>
+              <li>Withdraw consent you have given, which stops future use based on it.</li>
+            </ul>
+            <p>
+              Because your academy controls its records, some requests may be passed to your academy
+              to complete.
+            </p>
+
+            <h2>9. Changes to this policy</h2>
+            <p>
+              We may update this policy. We will post the new version here and change the
+              &quot;Last updated&quot; date. For important changes, we will also tell you in the app
+              or by email.
+            </p>
+
+            <h2>10. Contact and Grievance Officer</h2>
+            <p>
+              For questions about this policy, to use your rights, or to raise a complaint, contact
+              our Grievance Officer. We will acknowledge your complaint and work to resolve it within
+              the time set by Indian law.
             </p>
             <address className={styles.address}>
-              <strong>{COMPANY_NAME}</strong>
+              <strong>Grievance Officer, {COMPANY_NAME}</strong>
               <br />
-              Email:{" "}
-              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+              Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
             </address>
             <p>
-              For general product support, see our{" "}
-              <Link href="/contact">Contact</Link> page.
+              For general product support, see our <Link href="/contact">Contact</Link> page.
             </p>
           </div>
         </div>

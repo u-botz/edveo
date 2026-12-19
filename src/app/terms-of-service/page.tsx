@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "Terms governing use of the Edveo platform, including acceptable use, billing, termination, and liability.",
 };
 
-const LAST_UPDATED = "26 April 2026";
+const LAST_UPDATED = "19 December 2026";
 const COMPANY_NAME = "Edveo Technologies Private Limited";
 
 export default function TermsOfServicePage() {
@@ -30,7 +30,8 @@ export default function TermsOfServicePage() {
             <p>
               These Terms of Service (&quot;Terms&quot;) are a binding agreement between you and{" "}
               {COMPANY_NAME} (&quot;Edveo&quot;, &quot;we&quot;, &quot;us&quot;) for use of the Edveo
-              software, websites, and related services (the &quot;Services&quot;).
+              software, the Edveo mobile app for Android and iOS, websites, and related services
+              (the &quot;Services&quot;).
             </p>
             <p>
               By creating an account, clicking acceptance where offered, or using the Services, you
@@ -53,6 +54,17 @@ export default function TermsOfServicePage() {
               <li>You comply with these Terms and all applicable laws.</li>
               <li>You do not use the Services in a jurisdiction where such use is prohibited.</li>
             </ul>
+            <p>
+              <strong>Students.</strong> You must be at least 13 years old to use the Edveo app. If
+              you are under 18, you may use the Services only with the consent of a parent or
+              guardian, usually given through the school or academy that enrols you, and your parent
+              or guardian accepts these Terms for you.
+            </p>
+            <p>
+              <strong>Academies.</strong> An academy is the school, coaching centre, institute or
+              educator that offers courses on Edveo. Each academy is responsible for its own
+              courses, teaching, prices, fees and the students it admits.
+            </p>
             <p>
               Features, limits, and availability may depend on your plan. We may refuse service to
               anyone for legitimate business or legal reasons.
@@ -85,7 +97,24 @@ export default function TermsOfServicePage() {
               <li>
                 Resell or sublicense access to the Services without Edveo&apos;s written consent.
               </li>
+              <li>
+                Record, download outside the app, copy or share lessons, live classes, tests or
+                other course content, or share your account with others.
+              </li>
+              <li>
+                Cheat in tests, or help others cheat, for example by sharing questions or answers.
+              </li>
+              <li>
+                Post abusive, hateful, sexual or harassing content in chat or community discussions,
+                or share another person&apos;s personal details or photos without their consent.
+              </li>
             </ul>
+            <p>
+              You are responsible for what you post. You keep ownership of it, and you allow Edveo
+              and your academy to store and show it to provide the Services. Course content belongs
+              to the academy or educator who made it. To report content, contact your academy or
+              write to us.
+            </p>
             <p>
               We may investigate suspected violations and cooperate with law enforcement. We may
               remove content or suspend access where we reasonably believe these rules are broken.
@@ -109,6 +138,14 @@ export default function TermsOfServicePage() {
               promptly; we will review good-faith billing disputes.
             </p>
             <p>
+              <strong>Courses and fees paid to an academy</strong> — when you buy a course or pay
+              fees to an academy, in the app or on its website, the academy is the seller and
+              Edveo provides the platform. Prices, access periods and refunds follow the
+              academy&apos;s own policy; ask your academy about refunds. On Android and the web,
+              payments are processed by Razorpay and the money goes to the academy. On iPhone,
+              purchases are made through Apple, and Apple&apos;s payment and refund terms apply.
+            </p>
+            <p>
               Taxes, if any, are your responsibility unless we state otherwise. Currency and
               inclusive/exclusive tax display follow what is shown at purchase.
             </p>
@@ -117,7 +154,9 @@ export default function TermsOfServicePage() {
             <p>
               <strong>By you.</strong> You may stop using the Services and, where the product
               allows, cancel your subscription or close your account according to in-product
-              controls or by contacting support.
+              controls or by contacting support. See{" "}
+              <Link href="/delete-account">Delete your account</Link> for how to delete your
+              account and data.
             </p>
             <p>
               <strong>By Edveo.</strong> We may suspend or terminate access if you materially breach
