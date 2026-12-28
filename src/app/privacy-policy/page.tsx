@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "How Edveo Technologies Private Limited collects, uses, and shares personal data in the Edveo app and website, and how you can delete your data or contact us.",
 };
 
-const LAST_UPDATED = "19 December 2026";
+const LAST_UPDATED = "28 December 2026";
 const COMPANY_NAME = "Edveo Technologies Private Limited";
 
 export default function PrivacyPolicyPage() {
@@ -84,7 +84,7 @@ export default function PrivacyPolicyPage() {
 
             <h2>2. How we use your data</h2>
             <ul>
-              <li>To create your account and sign you in, including by SMS code.</li>
+              <li>To create your account and sign you in, including by a code sent to your phone by SMS or WhatsApp.</li>
               <li>To provide lessons, live classes, tests, practice and community features.</li>
               <li>
                 To give your academy reports on your progress, attendance and results, and to
@@ -124,7 +124,7 @@ export default function PrivacyPolicyPage() {
                   <li>video storage and streaming (Cloudflare and Bunny)</li>
                   <li>live classes (LiveKit)</li>
                   <li>push notifications (Google Firebase)</li>
-                  <li>SMS sign-in codes (our SMS provider) and bot protection (hCaptcha)</li>
+                  <li>SMS and WhatsApp sign-in codes (Message Central and Meta) and bot protection (hCaptcha)</li>
                   <li>email delivery (Amazon SES and Resend)</li>
                   <li>payments (Razorpay and Apple)</li>
                   <li>AI features (Anthropic, Google, OpenAI and Sarvam AI)</li>
