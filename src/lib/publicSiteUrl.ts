@@ -1,13 +1,13 @@
 /**
  * Canonical origin for sitemap.xml and robots.txt (no trailing slash).
  *
- * Defaults to https://edveo.co so URLs always match your production property in
- * Google Search Console. We intentionally do not use VERCEL_URL (*.vercel.app),
- * because GSC rejects sitemaps when loc URLs use a different host than the property.
+ * Defaults to the www host because edveo.co redirects there: a sitemap or canonical tag has to
+ * name the address that answers, not one that redirects. We intentionally do not use
+ * VERCEL_URL (*.vercel.app).
  *
  * Override when needed (e.g. staging): set NEXT_PUBLIC_SITE_URL.
  */
-const DEFAULT_SITE = "https://edveo.co";
+const DEFAULT_SITE = "https://www.edveo.co";
 
 export function publicSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.trim();

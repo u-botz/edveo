@@ -15,6 +15,8 @@ import base from "./consultancy.module.css";
 import s from "./growth.module.css";
 import photo from "./photography.module.css";
 import { photography } from "@/lib/photography";
+import type { Metadata } from "next";
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 const faqs=[
  ["Can we start with one specific challenge?","Yes. We can focus on a priority such as admissions, branding, operations or academic development. The scope starts with your institution’s needs."],
  ["Is EDVEO a consultancy or a technology company?","EDVEO is an educational growth and consultancy company. Our technology capabilities support the strategy through LMS, ERP, CRM, websites, AI tools and automation."],
