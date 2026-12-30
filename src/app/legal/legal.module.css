@@ -1,5 +1,6 @@
 .page {
-  background: #ffffff;
+  background: #060607;
+  font-family: var(--font-anek), var(--font-body);
   min-height: 100vh;
 }
 
@@ -12,39 +13,37 @@
 .header {
   margin-bottom: 48px;
   padding-bottom: 32px;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #2b2b31;
 }
 
 .eyebrow {
-  font-family: var(--font-body);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: #8ba3ff;
   margin: 0 0 12px;
 }
 
 .title {
-  font-family: var(--font-display);
+  font-family: inherit;
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 800;
-  color: var(--primary);
+  color: #f6f4ef;
   margin: 0 0 12px;
   letter-spacing: -0.02em;
 }
 
 .meta {
   font-size: 0.875rem;
-  color: #64748b;
+  color: #a9a8ae;
   margin: 0;
 }
 
 .body {
-  font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 1.75;
-  color: #374151;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: #d3d1d6;
 }
 
 .body p {
@@ -52,19 +51,19 @@
 }
 
 .body h2 {
-  font-family: var(--font-display);
+  font-family: inherit;
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--primary);
+  color: #f6f4ef;
   margin: 2.5rem 0 0.75rem;
   letter-spacing: -0.01em;
 }
 
 .body h3 {
-  font-family: var(--font-display);
+  font-family: inherit;
   font-size: 1rem;
   font-weight: 600;
-  color: #1f2937;
+  color: #f6f4ef;
   margin: 1.5rem 0 0.5rem;
 }
 
@@ -80,23 +79,28 @@
 }
 
 .body a {
-  color: var(--accent);
+  color: #8ba3ff;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .body a:hover {
-  color: var(--secondary);
+  color: #ffffff;
 }
 
 .address {
-  background: #f8fafc;
-  border-left: 3px solid var(--accent);
+  background: #131316;
+  border-left: 3px solid #8ba3ff;
   border-radius: 0 8px 8px 0;
   padding: 16px 20px;
   font-style: normal;
   font-size: 0.9rem;
   line-height: 1.8;
   margin: 0 0 1.25rem;
-  color: #374151;
+  color: #d3d1d6;
+}
+
+.body p,
+.body li {
+  font-family: inherit;
 }

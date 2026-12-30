@@ -20,7 +20,7 @@ export default function SiteNavbar(_props: { activePage?: NavPage }) {
   return <header className={s.header}>
     <a className={s.skip} href="#main-content">Skip to content</a>
     <div className={s.bar}>
-      <Link href="/" className={s.brand} aria-label="EDVEO home" onClick={() => setOpen(false)}><EdveoLogo variant="nav" /></Link>
+      <Link href="/" className={s.brand} aria-label="EDVEO home" onClick={() => setOpen(false)}><EdveoLogo variant="footer" /></Link>
       <button className={s.toggle} type="button" ref={toggle} aria-expanded={open} aria-controls="site-navigation" aria-label={open ? "Close navigation" : "Open navigation"} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
       <nav id="site-navigation" aria-label="Main navigation" className={`${s.nav} ${open ? s.open : ""}`}>
         {links.map(l => <Link key={l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined} onClick={() => setOpen(false)}>{l.label}</Link>)}

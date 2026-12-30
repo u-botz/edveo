@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { Anek_Latin } from "next/font/google";
 import { COMPANY_LEGAL_NAME, COMPANY_PHONE_TEL } from "@/lib/companyPublicInfo";
 import { CONTACT_EMAIL } from "@/lib/contactEmail";
 import { publicSiteUrl } from "@/lib/publicSiteUrl";
 import "./globals.css";
+const anek = Anek_Latin({ subsets: ["latin"], axes: ["wdth"], variable: "--font-anek" });
 export const metadata: Metadata = {
   metadataBase: new URL(publicSiteUrl()),
   title: "EDVEO — Educational Growth & Consultancy",
@@ -38,5 +40,5 @@ const organization = {
   sameAs: ["https://www.linkedin.com/company/ubotz", "https://www.instagram.com/edveo_/"],
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body id="top">{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} /></body></html>;
+  return <html lang="en" className={anek.variable}><body id="top">{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} /></body></html>;
 }
