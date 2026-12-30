@@ -7,7 +7,7 @@ import EdveoLogo from "./EdveoLogo";
 import s from "./siteNavbar.module.css";
 
 export type NavPage = "home" | "solutions" | "pricing" | "resources" | "about" | "contact" | "product" | "services" | "approach" | "technology";
-const links = [{ href: "/work", label: "Our work" }, { href: "/services", label: "Expertise" }, { href: "/approach", label: "Approach" }, { href: "/about", label: "About" }];
+const links = [{ href: "/work", label: "Our work" }, { href: "/services", label: "Expertise" }, { href: "/approach", label: "Approach" }, { href: "/products", label: "Products" }, { href: "/about", label: "About" }];
 export default function SiteNavbar(_props: { activePage?: NavPage }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();

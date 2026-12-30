@@ -9,6 +9,7 @@ import MobileGrowthContact from "./components/MobileGrowthContact";
 import GrowthPicker from "./components/growth/GrowthPicker";
 import HeroWall from "./components/growth/HeroWall";
 import { capabilities, institutions, journey } from "@/lib/consultancy";
+import { edveoApps } from "@/lib/apps";
 import { COMPANY_WHATSAPP_CTA_URL } from "@/lib/companyPublicInfo";
 import s from "./components/growth/growthHome.module.css";
 
@@ -18,7 +19,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const apps = [["Edveo School", "for schools"], ["Edveo Teaching", "for online teachers"], ["Edveo Live", "for one-to-one classes"]];
 const faqs = [
   ["Can we start with one specific challenge?", "Yes. We can focus on a priority such as admissions, branding, operations or academic development. The scope starts with your institution’s needs."],
   ["Is Edveo a consultancy or a technology company?", "Edveo is an educational growth and consultancy company. Our technology supports the strategy through LMS, ERP, CRM, websites, AI tools and automation."],
@@ -57,7 +57,7 @@ export default function Home() {
           <div><ul>{service.items.map(item => <li key={item}>{item}</li>)}</ul><Link href={`/services#${service.id}`}>More about this <ArrowUpRight aria-hidden="true" /></Link></div>
         </div>
       </article>)}</div>
-      <div className={s.apps}><p>When your plan needs software, we already make it.</p><ul>{apps.map(([name, who]) => <li key={name}><strong>{name}</strong> {who}</li>)}</ul><Link href="/technology">See our technology <ArrowUpRight aria-hidden="true" /></Link></div>
+      <div className={s.apps}><p>When your plan needs software, we already make it.</p><ul>{edveoApps.map(app => <li key={app.id}><strong>{app.name}</strong></li>)}</ul><Link href="/products">See our products <ArrowUpRight aria-hidden="true" /></Link></div>
     </div></section>
 
     <section className={s.section} aria-labelledby="journey-title"><div className={s.wrap}>
