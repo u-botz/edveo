@@ -1,3 +1,6 @@
+/** Registered company name. */
+export const COMPANY_LEGAL_NAME = "Edveo Technologies Private Limited";
+
 /** WhatsApp click-to-chat for floating button (no pre-filled message). */
 export const COMPANY_WHATSAPP_URL = "https://wa.me/919895656279";
 
